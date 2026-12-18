@@ -82,6 +82,8 @@ nav a:hover { color: var(--ink); }
   font-size: 1.05rem;
   max-width: 34ch;
 }
+.hero p.role a { color: #E8EBEF; }
+.hero p.role a:hover { color: var(--amber); }
 .hero figure { margin: 0; align-self: end; justify-self: end; }
 .hero img {
   display: block;
@@ -137,6 +139,13 @@ main p { margin: 0 0 1.1rem; }
 .pubs .title { display: block; font-weight: 600; }
 .pubs .venue { color: var(--slate); }
 .year-head { color: var(--slate); font-weight: 400; font-size: 1rem; margin: 2.2rem 0 0.4rem; }
+
+/* News */
+.news { list-style: none; padding: 0; margin: 0; max-width: var(--measure); }
+.news li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 0.75rem 0; border-top: 1px solid var(--line); }
+.news li:last-child { border-bottom: 1px solid var(--line); }
+.news .when { color: var(--slate); }
+@media (max-width: 720px) { .news li { grid-template-columns: 1fr; gap: 0.15rem; } }
 
 /* Plain lists */
 main ul.plain { padding-left: 1.1rem; }

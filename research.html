@@ -35,6 +35,9 @@
     <p>I treat these trajectories as the object of study. The first goal is a multimodal model of failure in multi-step agentic workflows, one that captures how errors originate, propagate, and compound. The second is to use that model to estimate the probability of rare but consequential failures and to identify the pathways that lead to them. Rare-event simulation and large deviation theory are the natural tools here: the failures that matter most in deployment are exactly the ones too infrequent to observe by running the agent a few hundred times.</p>
     <p>Alongside prediction, I am interested in diagnosis. When an agent fails, which step actually caused it? Answering that well requires causal reasoning over the trajectory rather than a scan for the last thing that went wrong.</p>
 
+    <h2>Software</h2>
+    <p><a href="https://github.com/shruthikubatur/tracemark">tracemark</a> is an open-source tool for annotating where and how AI agent runs go wrong. An annotator steps through a trace, marks the steps where things went wrong, and records the failure type, whether each step is a root or secondary cause, and trajectory-level labels. It is the annotation tool behind the group's benchmark work and is released under the Apache 2.0 license.</p>
+
     <h2>Vision-language and spatial AI</h2>
     <p>Much of my industry work was on models that reason about the physical world: vision-language models for spatial reasoning and 3D scene understanding, point tracking, and camera imaging pipelines. Agents that act in the world will increasingly be built on models like these, and their failure modes are often perceptual. I continue to work on how multimodal models perceive, and misperceive, space and geometry.</p>
 
